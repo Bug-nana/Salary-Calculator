@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-electron
+.npm-cache
+.electron-cache
+.electron-runtime-version
+.home
+*.db
+*.db-shm
+*.db-wal
+release
